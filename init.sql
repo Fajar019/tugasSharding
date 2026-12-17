@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS customers (
+    id INT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    balance NUMERIC(12, 2) DEFAULT 1000000
+);
+
+CREATE TABLE IF NOT EXISTS products (
+    id INT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    price NUMERIC(12, 2) NOT NULL,
+    stock INT DEFAULT 100
+);
